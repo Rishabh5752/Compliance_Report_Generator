@@ -1,0 +1,15 @@
+gradio==4.39.0
+transformers==4.43.3
+torch==2.3.1
+fpdf==1.7.2
+matplotlib==3.7.2
+numpy==1.25.1
+langchain
+accelerate
+langchain 
+faiss-cpu 
+sentence-transformers 
+plotly 
+langchain-community
+openai==0.28
+pypdf
